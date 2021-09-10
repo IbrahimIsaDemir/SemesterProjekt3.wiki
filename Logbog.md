@@ -14,4 +14,6 @@
 
 **What was made?:** A group contract has been made and a gantt-diagram with the deadlines of the overall submission
 
-**Until next time:** 
+**Until next time:** If needed to, read about SCRUM and the project-description
+
+**Next time:** SCRUM, Supervisor contract.
