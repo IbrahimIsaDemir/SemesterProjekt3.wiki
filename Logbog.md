@@ -9,7 +9,7 @@
 **Place:** Discord
 
 **Point in time:** 10:00 - 12:45
-**Presence:** Ibrahim, Jakub, Farhiya, Alex & Oguz
+**Presence:** Ibrahim, Jakub, Farhiya, Alexander & Oguz
 
 **What was made?:** A group contract has been made and a gantt-diagram with the deadlines of the overall submission
 
