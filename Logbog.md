@@ -12,6 +12,6 @@
 
 **Presence:** Ibrahim, Jakub, Farhiya, Alex & Oguz
 
-**What was made?:** A group contract has been made
+**What was made?:** A group contract has been made and a gantt-diagram with the deadlines of the overall submission
 
 **Until next time:** 
