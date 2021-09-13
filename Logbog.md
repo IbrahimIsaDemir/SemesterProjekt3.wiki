@@ -17,3 +17,15 @@
 **Until next time:** If needed to, read about SCRUM and the project-description
 
 **Next time:** SCRUM, Supervisor contract.
+
+
+
+# Week 37 - 13. September
+
+**Place:** Project room + Discord
+
+**Point in time:** 12.00-
+
+**Presence:** Ibrahim, Jakub, Alexander, Oguz & Farhiya (Online)
+
+**What was made?:** We started writing down questions we wanted to ask our supervisor for our first meeting. We discussed our project and project proposal and started making our project proposal. We made a SCRUM document in which we discussed scrum and assigned roles for each group member.
