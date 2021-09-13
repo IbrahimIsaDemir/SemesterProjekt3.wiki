@@ -24,7 +24,7 @@
 
 **Place:** Project room + Discord
 
-**Point in time:** 12.00-
+**Point in time:** 12.00-14.00
 
 **Presence:** Ibrahim, Jakub, Alexander, Oguz & Farhiya (Online)
 
