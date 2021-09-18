@@ -29,3 +29,22 @@
 **Presence:** Ibrahim, Jakub, Alexander, Oguz & Farhiya (Online)
 
 **What was made?:** We started writing down questions we wanted to ask our supervisor for our first meeting. We discussed our project and project proposal and started making our project proposal. We made a SCRUM document in which we discussed scrum and assigned roles for each group member.
+
+
+
+# Week 37 - 17. September
+
+**Place:** Project room
+
+**Point in time:** 11:00-13:30
+
+**Presence:** Jakub, Alexander, Oguz & Farhiya
+
+**What was made?:**
+We had a group meeting with our supervisor Kamrul, and we finished the first draft of the supervisor agreement/contract.
+
+**Until next time:**
+Everyone should have read the PDF about the project.
+
+**Next time:**
+Problem, start of the project proposal.
