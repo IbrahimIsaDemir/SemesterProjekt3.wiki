@@ -48,3 +48,4 @@ Everyone should have read the PDF about the project.
 
 **Next time:**
 Problem, start of the project proposal.
+# Week 38 - 20. September
