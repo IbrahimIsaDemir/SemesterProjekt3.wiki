@@ -48,4 +48,17 @@ Everyone should have read the PDF about the project.
 
 **Next time:**
 Problem, start of the project proposal.
+
 # Week 38 - 20. September
+
+**Place:** Ø42-605b-0
+
+**Presence:** Jakub, Alexander, Oguz & Farhiya (Ibrahim came later)
+
+**What was made?:**
+The group tested the beer machine and tried to understand its functionality.
+
+**Until next time:**
+
+**Next time:**
+Problem, start of the project proposal.
