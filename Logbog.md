@@ -65,7 +65,7 @@ Problem, start of the project proposal.
 
 # Week 38 - 23. September
 
-**Place:** 
+**Place:** in U149A ø17-411-0
 
 **Presence:** Jakub, Alexander, Oguz & Farhiya (Ibrahim and Hudayfa on discord)
 
