@@ -75,8 +75,8 @@ Problem, start of the project proposal.
 
 **What was made?:**
 
-.The supervisor did not meet it with us.
-.We should finalize our contract together before supervisor sign it .
+
+.We  finalized our contract together before supervisor sign it .
 
 **Until next time:**
 
