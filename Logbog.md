@@ -65,16 +65,23 @@ Problem, start of the project proposal.
 
 # Week 38 - 23. September
 
-**Place:**  in U149A  Ø17-411-0
+**Place:** 
 
-**Presence:** Jakub, Alexander, Oguz & Farhiya (Ibrahim and Hudayfa on discord)
+ in U149A  Ø17-411-0
+
+**Presence:**
+
+ Jakub, Alexander, Oguz & Farhiya (Ibrahim and Hudayfa on discord)
 
 **What was made?:**
 
 .The supervisor did not meet it with us.
+
 **Until next time:**
+
 Everyone should have again read the PDF about the project, but this time read it more carefully.see you on friday  .
 
 **Next time:**
+
 Brainstorm, Problem, start of the project proposal.
 
