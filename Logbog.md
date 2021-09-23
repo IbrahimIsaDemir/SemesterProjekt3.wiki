@@ -73,7 +73,7 @@ Problem, start of the project proposal.
 
 
 **Until next time:**
-
+Everyone should have again read the PDF about the project, but this time read it more carefully.see you on friday  .
 **Next time:**
 Brainstorm, Problem, start of the project proposal.
 
