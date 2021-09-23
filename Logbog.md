@@ -71,7 +71,7 @@ Problem, start of the project proposal.
 
 **What was made?:**
 
-
+.The supervisor did not meet it with us.
 **Until next time:**
 Everyone should have again read the PDF about the project, but this time read it more carefully.see you on friday  .
 
