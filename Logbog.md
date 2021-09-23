@@ -62,3 +62,18 @@ The group tested the beer machine and tried to understand its functionality.
 
 **Next time:**
 Problem, start of the project proposal.
+
+# Week 38 - 23. September
+
+**Place:** 
+
+**Presence:** Jakub, Alexander, Oguz & Farhiya (Ibrahim and Hudayfa on discord)
+
+**What was made?:**
+
+
+**Until next time:**
+
+**Next time:**
+Brainstorm, Problem, start of the project proposal.
+
