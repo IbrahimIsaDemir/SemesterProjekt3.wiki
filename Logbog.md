@@ -1,5 +1,23 @@
 
+# Week 38 - 24. September
 
+**Place:** 
+
+ in u33A
+
+**Presence:**
+
+ Jakub, Alexander, Oguz, Farhiya Ibrahim and Hudayfa.
+
+**What was made?:**
+
+We finished our project proposal and send it to review
+
+**Next time:**
+
+Start on the presentation
+
+-----------------
 # Week 38 - 23. September
 
 **Place:** 
