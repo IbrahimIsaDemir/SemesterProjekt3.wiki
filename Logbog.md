@@ -97,7 +97,7 @@ Problem, start of the project proposal.
 
 **Point in time:** 10:00 - 12:45
 
-**Presence:** Ibrahim, Jakub, Alexander & Oguz (Farhiya on Discord) 
+**Presence:** Ibrahim, Jakub, Alexander, Oguz & Farhiya 
 
 **What was made?:** A group contract has been made and a gantt-diagram with the deadlines of the overall submission
 
@@ -116,8 +116,7 @@ Problem, start of the project proposal.
 
 **Presence:** 
 
-Ibrahim, Jakub, Farhiya, Hudayfa , Alexander & Oguz
-
+Ibrahim, Jakub, Hudayfa , Alexander & Oguz (Farhiya on Discord) )
 **What was made?:** 
 
 We had made our PDF presentation to  the project proposal 
