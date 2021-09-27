@@ -1,46 +1,51 @@
+# Week 38 - 27. September
+
+**Place:** Ø32-600a-2 Project Room  
+
+**Point in time:** 12:00 - 15:00  
+
+**Presence:** Ibrahim, Jakub, Hudayfa, Alexander & Oguz (Farhiya on Discord) 
+
+**What was made?:** We had made our PDF presentation to  the project proposal 
+
+**Until next time:** 
+
+**Next time:** We should present the project introduction to our supervisor.
+
+
+***
+
 
 # Week 38 - 24. September
 
-**Place:** 
+**Place:** U33A
 
- in u33A
+**Presence:** Jakub, Alexander, Oguz, Farhiya Ibrahim and Hudayfa.
 
-**Presence:**
+**What was made?:** We finished our project proposal and send it to review
 
- Jakub, Alexander, Oguz, Farhiya Ibrahim and Hudayfa.
+**Next time:** Start on the presentation
 
-**What was made?:**
 
-We finished our project proposal and send it to review
+***
 
-**Next time:**
 
-Start on the presentation
-
------------------
 # Week 38 - 23. September
 
-**Place:** 
+**Place:** in U149A  Ø17-411-0
 
- in U149A  Ø17-411-0
+**Presence:** Jakub, Alexander, Oguz & Farhiya (Ibrahim and Hudayfa on discord)
 
-**Presence:**
+**What was made?:** We  finalized our contract together before supervisor sign it.
 
- Jakub, Alexander, Oguz & Farhiya (Ibrahim and Hudayfa on discord)
-
-**What was made?:**
-
-
-.We  finalized our contract together before supervisor sign it .
-
-**Until next time:**
-
-Everyone should have again read the PDF about the project, but this time read it more carefully.see you on friday  .
+**Until next time:** Everyone should have again read the PDF about the project, but this time read it more carefully. See you on Friday.
 
 **Next time:**
 
 Brainstorm, Problem, start of the project proposal.
 
+
+***
 
 
 # Week 38 - 20. September
@@ -57,6 +62,8 @@ The group tested the beer machine and tried to understand its functionality.
 **Next time:**
 Problem, start of the project proposal.
 
+
+***
 
 
 # Week 37 - 17. September
@@ -77,8 +84,9 @@ Everyone should have read the PDF about the project.
 Problem, start of the project proposal.
 
 
-
 ***
+
+
 # Week 37 - 13. September
 
 **Place:** Project room + Discord
@@ -89,6 +97,8 @@ Problem, start of the project proposal.
 
 **What was made?:** We started writing down questions we wanted to ask our supervisor for our first meeting. We discussed our project and project proposal and started making our project proposal. We made a SCRUM document in which we discussed scrum and assigned roles for each group member.
 
+
+***
 
 
 # Week 36 - 10. September
@@ -105,26 +115,4 @@ Problem, start of the project proposal.
 
 **Next time:** SCRUM, Supervisor contract.
 
-# Week 36 - 27. September
 
-**Place:** 
-
-Ø32-600a-2 Project Room
-
-**Point in time:**
-
- 12:00 - 15:00
-
-**Presence:** 
-
-Ibrahim, Jakub, Hudayfa , Alexander & Oguz (Farhiya on Discord) 
-
-**What was made?:** 
-
-We had made our PDF presentation to  the project proposal 
-
-**Until next time:** 
-
-**Next time:
-
-We should present the project introduction to our supervisor.
