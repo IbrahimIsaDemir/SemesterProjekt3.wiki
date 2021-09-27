@@ -108,6 +108,7 @@ Problem, start of the project proposal.
 # Week 36 - 27. September
 
 **Place:** 
+
 Ø32-600a-2 Project Room
 
 **Point in time:**
