@@ -104,3 +104,28 @@ Problem, start of the project proposal.
 **Until next time:** If needed to, read about SCRUM and the project-description
 
 **Next time:** SCRUM, Supervisor contract.
+
+# Week 36 - 27. September
+
+**Place:** Discord
+
+**Point in time:**
+
+ 12:00 - 15:00
+
+**Presence:** 
+
+Ibrahim, Jakub, Farhiya, Alexander & Oguz
+
+**What was made?:** 
+
+
+
+**Until next time:** 
+
+
+
+
+**Next time:** 
+
+
