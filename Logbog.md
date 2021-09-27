@@ -93,8 +93,7 @@ Problem, start of the project proposal.
 
 # Week 36 - 10. September
 
-**Place:** 
-Ø32-600a-2 Project Room
+**Place:** Discord
 
 **Point in time:** 10:00 - 12:45
 
@@ -108,7 +107,8 @@ Problem, start of the project proposal.
 
 # Week 36 - 27. September
 
-**Place:** Discord
+**Place:** 
+Ø32-600a-2 Project Room
 
 **Point in time:**
 
