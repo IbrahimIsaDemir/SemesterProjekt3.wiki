@@ -116,7 +116,8 @@ Problem, start of the project proposal.
 
 **Presence:** 
 
-Ibrahim, Jakub, Hudayfa , Alexander & Oguz (Farhiya on Discord) )
+Ibrahim, Jakub, Hudayfa , Alexander & Oguz (Farhiya on Discord) 
+
 **What was made?:** 
 
 We had made our PDF presentation to  the project proposal 
@@ -124,4 +125,5 @@ We had made our PDF presentation to  the project proposal
 **Until next time:** 
 
 **Next time:
+
 We should present the project introduction to our supervisor.
