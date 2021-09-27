@@ -93,11 +93,12 @@ Problem, start of the project proposal.
 
 # Week 36 - 10. September
 
-**Place:** Discord
+**Place:** 
+Ø32-600a-2 Project Room
 
 **Point in time:** 10:00 - 12:45
 
-**Presence:** Ibrahim, Jakub, Farhiya, Alexander & Oguz
+**Presence:** Ibrahim, Jakub, Alexander & Oguz (Farhiya on Discord) 
 
 **What was made?:** A group contract has been made and a gantt-diagram with the deadlines of the overall submission
 
