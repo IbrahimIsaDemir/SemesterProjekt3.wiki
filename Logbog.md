@@ -1,4 +1,4 @@
-# Week 38 - 27. September
+# Week 39 - 27. September
 
 **Place:** Ø32-600a-2 Project Room  
 
