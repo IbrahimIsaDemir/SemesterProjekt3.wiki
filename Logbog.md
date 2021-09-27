@@ -115,17 +115,13 @@ Problem, start of the project proposal.
 
 **Presence:** 
 
-Ibrahim, Jakub, Farhiya, Alexander & Oguz
+Ibrahim, Jakub, Farhiya, Hudayfa , Alexander & Oguz
 
 **What was made?:** 
 
-
+We had made our PDF presentation to  the project proposal 
 
 **Until next time:** 
 
-
-
-
-**Next time:** 
-
-
+**Next time:
+We should present the project introduction to our supervisor.
