@@ -1,3 +1,21 @@
+# Week 39 - 30. September
+
+**Place:** Ø32-603a-2 
+
+**Point in time:** 12:15 - 13:00  
+
+**Presence:** Ibrahim, Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+
+**What was made?:** The introduction presentation has been presented. 
+
+**Until next time:** 
+
+**Next time:** The project proposal will be finalized and sent to the supervisor.
+
+
+***
+
+
 # Week 39 - 27. September
 
 **Place:** Ø32-600a-2 Project Room  
