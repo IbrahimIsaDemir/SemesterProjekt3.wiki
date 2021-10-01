@@ -10,7 +10,7 @@
 
 **Until next time:** 
 
-**Next time:** The project proposal will be finalized and sent to the supervisor.
+**Next time:** The project proposal will be finalized and sent to the supervisor and the review groups.
 
 
 ***
