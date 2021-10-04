@@ -1,3 +1,20 @@
+# Week 39 - 31. September
+
+**Place:** Ø42-605b-0
+
+**Point in time:** 10-13 
+
+**Presence:** Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+
+**What was made?:** The project proposal has been finalised as a draft and sent to the supervisor and review groups.
+
+**Until next time:** Book the room with the beer machine
+
+**Next time:** More tests on the beer machine
+
+
+***
+
 # Week 39 - 30. September
 
 **Place:** Ø32-603a-2 
