@@ -1,6 +1,6 @@
 # Week 39 - 31. September
 
-**Place:** Ø42-605b-0
+**Place:** Ø32-603a-2
 
 **Point in time:** 10-13 
 
