@@ -1,3 +1,21 @@
+# Week 40 - 04 Oktober
+
+**Place:** Ø42-605b-0 (Ølmaskinen)
+
+**Point in time:** 11:30 - 13:00
+
+**Presence:** Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+
+**What was made?:** The group has experimented on the beer machine. However there is an issue with running the java code with the machine.
+
+**Until next time:** 
+
+**Next time:** Find a way to make the machine work with our java code. The group will also work on writing reviews on the other groups Project Proposals.
+
+
+***
+
+
 # Week 39 - 31. September
 
 **Place:** Ø32-603a-2
