@@ -6,7 +6,7 @@
 
 **Presence:** Jakub, Hudayfa, Alexander, Oguz & Farhiya.
 
-**What was made?:** The group has experimented on the beer machine. However there is an issue with running the java code with the machine.
+**What was made?:** .The group has experimented on the beer machine. However there is an issue with running the java code with the machine.
 
 **Until next time:** 
 
@@ -180,9 +180,8 @@ Problem, start of the project proposal.
 **What was made?:** 
 
 The group  worked with writing reviews to the other groups Project Proposals.
-**Until next time:** 
 
-**Next time:** 
+**Until next time:** 
 
 Find a way to make the machine work with our java code. 
 
