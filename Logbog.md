@@ -168,4 +168,23 @@ Problem, start of the project proposal.
 
 **Next time:** SCRUM, Supervisor contract.
 
+******
+# Week 40 - 08 Oktober
 
+**Place:**  online on Discord 
+
+**Point in time:** 10:00 - 13:00
+
+**Presence:**  Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+
+**What was made?:** 
+
+The group  worked with writing reviews to the other groups Project Proposals.
+**Until next time:** 
+
+**Next time:** 
+
+Find a way to make the machine work with our java code. 
+
+
+***
