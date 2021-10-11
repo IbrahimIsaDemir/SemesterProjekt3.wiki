@@ -1,3 +1,22 @@
+# Week 41 - 11 Oktober
+
+**Place:**  online on Discord 
+
+**Point in time:** 10:30 - 13:00
+
+**Presence:**  Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+
+**What was made?:** 
+
+The group worked on the Project Proposal, by using the feedback from group 03 + group 09
+
+**Until next time:** 
+
+The group members has to finish the point they were working on.
+
+
+***
+
 # Week 40 - 08 Oktober
 
 **Place:**  online on Discord 
