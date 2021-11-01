@@ -15,11 +15,10 @@ In library
 
 **What was made?:** 
 
-
-
+The group worded with analyse requirements, and made part of ( use cade mode) 
 **Until next time:** 
 
-
+The group will work with
 
 
 ***
