@@ -1,4 +1,28 @@
 
+# Week 44 - 1 November
+
+**Place:** 
+
+In library 
+
+**Point in time:** 
+
+13:00 - ??
+
+**Presence:** 
+
+ Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+
+**What was made?:** 
+
+
+
+**Until next time:** 
+
+
+
+
+***
 
 
 # Week 43 - 28 Oktober
@@ -9,7 +33,7 @@
 
 **Point in time:** 
 
-10:30 - 13:00
+14:00 - 16:00
 
 **Presence:** 
 
