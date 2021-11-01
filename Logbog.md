@@ -1,18 +1,27 @@
-# Week 41 - 11 Oktober
 
-**Place:**  online on Discord 
 
-**Point in time:** 10:30 - 13:00
 
-**Presence:**  Jakub, Hudayfa, Alexander, Oguz & Farhiya.
+# Week 43 - 28 Oktober
+
+**Place:** 
+
+ Ø42-605b-0 (beer machine room) 
+
+**Point in time:** 
+
+10:30 - 13:00
+
+**Presence:** 
+
+ Jakub, Hudayfa, Alexander, Oguz & Farhiya.
 
 **What was made?:** 
 
-The group worked on the Project Proposal, by using the feedback from group 03 + group 09
+The group has found the  solution that how to connect with beer machine.
 
 **Until next time:** 
 
-The group members has to finish the point they were working on.
+The group will work with analyse requirements (use case model)
 
 
 ***
