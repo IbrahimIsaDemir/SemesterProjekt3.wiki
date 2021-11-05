@@ -11,7 +11,7 @@ in beer machine room
 
 **Presence:** 
 
- Jakub, Alexander, Oguz & Farhiya(Hudayfa på Discord).
+ Jakub, Alexander, Oguz & Farhiya(Hudayfa on Discord).
 
 **What was made?:** 
 
