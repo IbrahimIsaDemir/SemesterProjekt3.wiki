@@ -1,4 +1,31 @@
 
+# Week 44 - 5  November
+
+**Place:** 
+
+in beer machine room 
+
+**Point in time:** 
+
+10:00 - 14:30
+
+**Presence:** 
+
+ Jakub, Alexander, Oguz & Farhiya(Hudayfa på Discord).
+
+**What was made?:** 
+
+The group are testning the beer machine
+
+**Until next time:** 
+
+The group will complete analyse requirements
+
+
+***
+
+
+
 # Week 44 - 1 November
 
 **Place:** 
